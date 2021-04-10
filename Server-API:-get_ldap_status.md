@@ -12,4 +12,6 @@ None
 
 # Errors
 **Error 1**: LDAP connection failed
+
+
 In this case, **data** becomes a string that contains the error information
