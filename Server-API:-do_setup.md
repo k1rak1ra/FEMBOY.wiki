@@ -21,3 +21,6 @@
 # Outputs
 **data**: JSON object 
 * **session**: string (Session token for newly created root user)
+
+# Errors
+Returns nothing if server is already set up
