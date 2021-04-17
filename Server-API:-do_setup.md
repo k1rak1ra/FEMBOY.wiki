@@ -24,3 +24,6 @@
 
 # Errors
 Returns nothing if server is already set up
+
+
+**Error 1**: SQL connection failed, error message is in **error_text**
