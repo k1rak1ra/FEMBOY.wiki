@@ -17,3 +17,6 @@
 
 # Errors
 **Error 1**: Username or password is incorrect
+
+
+**Error 2**: Feature level mismatch
