@@ -11,3 +11,6 @@
 
 # Outputs
 None
+
+# Errors
+**Error 1**: User's name was not unique
