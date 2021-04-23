@@ -19,6 +19,7 @@ None
 * **ldap_group_filter**: String (returns only if LDAP is configured and connection is successful)
 * **ldap_group_name_attribute**: String (returns only if LDAP is configured and connection is successful)
 * **ldap_admin_group_name**: String (returns only if LDAP is configured and connection is successful)
+* **ldap_server**: String (returns only if LDAP is configured and connection is successful)
 
 # Errors
 **Error 1**: LDAP connection failed
